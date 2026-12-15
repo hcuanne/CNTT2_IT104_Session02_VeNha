@@ -1,7 +1,7 @@
 # Nhật ký giữ - sửa - loại bỏ: phần mở rộng "Câu hỏi thường gặp"
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Nguyễn Hồng Quân
+Lớp: CNTT2
 
 Bản nháp nhật ký: người học cần tự xác nhận quyết định và bổ sung bằng chứng kiểm tra.
 
@@ -15,4 +15,4 @@ Chưa phát hiện đoạn cần sửa hoặc loại bỏ khi soát mã và ch�
 
 ## Câu lệnh đã gửi cho AI
 
-làm mở rộng cho t
+Dựa trên nội dung trang giới thiệu giải chạy Một Vòng Sân Trường, hãy đề xuất và viết mã HTML cho mục Câu hỏi thường gặp gồm 3 câu hỏi thiết thực đối với người tham gia. Chỉ sử dụng kiến thức Session 01, không dùng CSS hay JavaScript, tuân thủ cấu trúc tiêu đề và quy ước thụt lề 2 khoảng trắng.
